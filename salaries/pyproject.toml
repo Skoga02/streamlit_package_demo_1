@@ -7,11 +7,13 @@ authors = [
     { name = "Julius Fält Skoglund", email = "julius.faltskoglund@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "streamlit>=1.56.0",
+]
 
 [project.scripts]
 salaries = "salaries:main"
 
 [build-system]
-requires = ["uv_build>=0.8.18,<0.9.0"]
-build-backend = "uv_build"
+requires = ["hatchling"]
+build-backend = "hatchling.build"

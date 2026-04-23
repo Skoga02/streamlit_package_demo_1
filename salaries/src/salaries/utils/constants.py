@@ -1,12 +1,11 @@
 from pathlib import Path
 
+BASE_PATH = Path(__file__).parents[1]
 
+ASSETS_PATH = BASE_PATH / "assets"
+COMPONENTS_PATH = BASE_PATH / "components"
 
-ASSETS_PATH = Path(__file__).parents[1] /"assets"
-# COMPONENTS_PATH 
-# IMAGE_PATH
-# STYLES_PATH
-# MARKDOWN_PATH
-# DATA_PATH
-
-print(ASSETS_PATH)
+IMAGE_PATH = ASSETS_PATH / "image"
+STYLES_PATH = ASSETS_PATH / "style"
+MARKDOWN_PATH = ASSETS_PATH / "markdown"
+DATA_PATH = ASSETS_PATH / "data"
